@@ -1,13 +1,14 @@
 {
   "video": "images/demo.mp4",
-  "sha256": "17d676e583f0e06a51838bc057129332ffa61c523346d0d6c3482e014f59a7b6",
-  "duration_seconds": 180,
+  "sha256": "06bafcf47665d02bc5ac2c17068426a12c4b8a88bf365366f02e45d80765cbf7",
+  "duration_seconds": 163.7,
   "video_codec": "h264",
   "audio_codec": "aac",
+  "width": 1920,
+  "height": 1080,
   "full_decode_errors": 0,
-  "subtitles": "images/demo.vtt",
-  "subtitle_cues": 48,
-  "first_start": 0.0,
-  "last_end": 178.511,
-  "ordered_within_video": true
+  "subtitles": null,
+  "subtitle_cues": 0,
+  "remux_without_reencoding": true,
+  "source_video_and_audio_hashes_preserved": true
 }
